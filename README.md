@@ -1,3 +1,3 @@
 # kopiokosong-legal
-- [Kopitiam Privacy Policy](./kopitiam-privacy.html)
+- [Kopitiam Proxy Privacy Policy](./kopitiam-privacy.html)
 - [MemoKeeper Privacy Policy](./memokeeper-privacy.html)
